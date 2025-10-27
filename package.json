@@ -1,0 +1,16 @@
+{
+  "name": "free-fire-bot",
+  "version": "1.0.0",
+  "description": "Free Fire Bot Application",
+  "main": "app.py",
+  "scripts": {
+    "dev": "python app.py",
+    "start": "python Nm.py",
+    "test": "python simple_test.py",
+    "render": "gunicorn --bind 0.0.0.0:$PORT app:app"
+  },
+  "keywords": ["free-fire", "bot", "game-bot", "linux"],
+  "author": "Linux",
+  "license": "ISC",
+  "type": "commonjs"
+}
